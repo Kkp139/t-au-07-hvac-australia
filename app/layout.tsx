@@ -2,14 +2,23 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "CoolFlow HVAC | Air Conditioning & Heating | Adelaide, South Australia",
-  description: "CoolFlow HVAC — licensed air conditioning, heating and ventilation specialists in Adelaide and SA. Split system supply & install, ducted AC, evaporative cooling, gas heating. Free quotes. ARCtick certified.",
-  keywords: "air conditioning Adelaide, HVAC Adelaide, split system install Adelaide, ducted air conditioning SA, evaporative cooling, gas heating Adelaide, ARCtick certified",
+  title: "Professional Services | India & Australia",
+  description: "Premium professional services delivered with excellence.",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html lang="en">
+      <head>
+        <link
+          href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
